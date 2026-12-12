@@ -1,7 +1,10 @@
 {
-  "name": "dis",
-  "owner": { "name": "Dis", "url": "https://disein.app/" },
-  "description": "Dis plugin for Claude Code",
+  "name": "aksolab",
+  "owner": {
+    "name": "AksoLab",
+    "url": "https://github.com/AksoLab"
+  },
+  "description": "AksoLab plugins for Claude Code (Dis)",
   "plugins": [
     {
       "name": "dis",

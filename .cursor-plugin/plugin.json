@@ -3,7 +3,7 @@
   "description": "dis-design skill for Dis, a macOS design tool your coding agents can edit live. Connect the MCP server from Dis → Settings → Agents, or with the Add to Cursor link.",
   "version": "0.1.0",
   "author": {
-    "name": "Dis",
+    "name": "AksoLab",
     "url": "https://disein.app/"
   },
   "homepage": "https://disein.app/",
@@ -14,5 +14,6 @@
     "ui",
     "canvas"
   ],
-  "logo": "./assets/icon.png"
+  "logo": "./assets/icon.png",
+  "repository": "https://github.com/AksoLab/dis-plugin"
 }

@@ -5,6 +5,9 @@ description: Design workflow and judgment for Dis, a desktop design tool driven 
 
 # Dis Design
 
+Requires the Dis app (macOS) running: https://disein.app/download. If the Dis MCP tools (`apply_ops`, `get_guide`…)
+are missing, tell the user to install or open Dis and connect their agent (Settings › Agents) — don't fake the work.
+
 Goal: work that a senior product designer would sign. Quality comes from constraints (scales, tokens, few type
 tiers), relationships (inner gap < outer gap, one focal point, one primary action), a direction chosen for THIS
 brief, and a critique loop with screenshots + `lint` — not from more styling.

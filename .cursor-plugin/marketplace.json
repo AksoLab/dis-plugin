@@ -1,5 +1,13 @@
 {
-  "name": "dis",
-  "owner": { "name": "Dis", "url": "https://disein.app/" },
-  "plugins": [{ "name": "dis", "source": "./" }]
+  "name": "aksolab",
+  "owner": {
+    "name": "AksoLab",
+    "url": "https://github.com/AksoLab"
+  },
+  "plugins": [
+    {
+      "name": "dis",
+      "source": "./"
+    }
+  ]
 }

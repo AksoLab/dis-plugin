@@ -12,7 +12,7 @@ This repo contains no app source code. It packages two things so agents can use 
 Download it from **https://disein.app/download** (macOS, Apple silicon and Intel), or use Homebrew:
 
 ```sh
-brew install --cask OWNER/tap/dis
+brew install --cask aksolab/tap/dis
 ```
 
 Open Dis once. It starts the MCP server and writes a per-install access token to `~/.dis/mcp.json`. Agents must send that token as `Authorization: Bearer <token>`.
@@ -24,8 +24,8 @@ Open Dis once. It starts the MCP server and writes a per-install access token to
 ### Claude Code (plugin: MCP + skill)
 
 ```
-/plugin marketplace add OWNER/dis-plugin
-/plugin install dis@dis
+/plugin marketplace add AksoLab/dis-plugin
+/plugin install dis@aksolab
 ```
 
 The plugin reads the token from `~/.dis/mcp.json` on each connect through a `headersHelper` script (`scripts/dis-auth-header`), so you don't paste anything.
@@ -54,7 +54,7 @@ codex mcp add dis --url http://127.0.0.1:7979/mcp --bearer-token-env-var DIS_MCP
 ### Skill only (any agent, via [skills.sh](https://skills.sh))
 
 ```sh
-npx skills add OWNER/dis-plugin
+npx skills add AksoLab/dis-plugin
 ```
 
 ### Any other MCP client
