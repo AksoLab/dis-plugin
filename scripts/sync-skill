@@ -1,0 +1,27 @@
+#!/usr/bin/env sh
+# Re-copy the dis-design skill from a Dis app checkout (source of truth: <dis-repo>/skills/dis-design).
+# Usage: scripts/sync-skill <path-to-dis-repo>
+set -eu
+
+if [ "$#" -ne 1 ]; then
+  echo "usage: $0 <path-to-dis-repo>" >&2
+  exit 2
+fi
+
+src="$1/skills/dis-design"
+root="$(cd "$(dirname "$0")/.." && pwd)"
+dst="$root/skills/dis-design"
+
+if [ ! -f "$src/SKILL.md" ]; then
+  echo "error: $src/SKILL.md not found" >&2
+  exit 1
+fi
+
+rm -rf "$dst"
+mkdir -p "$root/skills"
+cp -R "$src" "$dst"
+# Drop files the app writes into installed copies, and OS junk.
+find "$dst" \( -name '.dis-skill.json' -o -name '.DS_Store' \) -delete
+
+echo "synced $src -> skills/dis-design"
+git -C "$root" status --short -- skills/dis-design || true

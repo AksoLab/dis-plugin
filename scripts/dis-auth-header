@@ -1,0 +1,19 @@
+#!/usr/bin/env sh
+# Print the Dis MCP auth header as JSON, for agents that take a headers helper command.
+# Dis writes a per-install bearer token to ~/.dis/mcp.json when its MCP server starts.
+# Output: {"Authorization":"Bearer <token>"}  (exit 1 if Dis has never run)
+set -eu
+
+f="${HOME}/.dis/mcp.json"
+if [ ! -f "$f" ]; then
+  echo "Dis MCP token not found ($f). Install and open Dis: https://disein.app/download" >&2
+  exit 1
+fi
+
+token="$(sed -n 's/.*"token"[[:space:]]*:[[:space:]]*"\([0-9a-fA-F]\{64\}\)".*/\1/p' "$f" | head -n 1)"
+if [ -z "$token" ]; then
+  echo "No valid token in $f. Open Dis to regenerate it." >&2
+  exit 1
+fi
+
+printf '{"Authorization":"Bearer %s"}\n' "$token"

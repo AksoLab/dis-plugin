@@ -1,0 +1,7 @@
+# ~/.codex/config.toml
+[mcp_servers.dis]
+url = "http://127.0.0.1:7979/mcp"
+# Point at scripts/dis-auth-header in your clone (absolute path), or use bearer_token_env_var instead.
+http_headers_helper = "/absolute/path/to/dis-plugin/scripts/dis-auth-header"
+# bearer_token_env_var = "DIS_MCP_TOKEN"
+startup_timeout_sec = 30

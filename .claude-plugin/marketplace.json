@@ -1,0 +1,12 @@
+{
+  "name": "dis",
+  "owner": { "name": "Dis", "url": "https://disein.app/" },
+  "description": "Dis plugin for Claude Code",
+  "plugins": [
+    {
+      "name": "dis",
+      "source": "./",
+      "description": "Dis MCP server (local, requires the Dis app) + dis-design skill."
+    }
+  ]
+}

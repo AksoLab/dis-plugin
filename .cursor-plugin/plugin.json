@@ -1,0 +1,18 @@
+{
+  "name": "dis",
+  "description": "dis-design skill for Dis, a macOS design tool your coding agents can edit live. Connect the MCP server from Dis → Settings → Agents, or with the Add to Cursor link.",
+  "version": "0.1.0",
+  "author": {
+    "name": "Dis",
+    "url": "https://disein.app/"
+  },
+  "homepage": "https://disein.app/",
+  "license": "MIT",
+  "keywords": [
+    "design",
+    "mcp",
+    "ui",
+    "canvas"
+  ],
+  "logo": "./assets/icon.png"
+}

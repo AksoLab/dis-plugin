@@ -1,0 +1,5 @@
+{
+  "name": "dis",
+  "owner": { "name": "Dis", "url": "https://disein.app/" },
+  "plugins": [{ "name": "dis", "source": "./" }]
+}

@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "dis": {
+      "type": "http",
+      "url": "http://127.0.0.1:7979/mcp",
+      "headers": { "Authorization": "Bearer <token from ~/.dis/mcp.json>" }
+    }
+  }
+}
