@@ -12,6 +12,8 @@ This repo contains no app source code. It packages two things so agents can use 
 Download it from **https://disein.app/download** (macOS, Apple silicon and Intel), or use Homebrew:
 
 ```sh
+brew tap aksolab/tap
+brew trust aksolab/tap   # Homebrew 6+ asks you to trust third-party taps
 brew install --cask aksolab/tap/dis
 ```
 
