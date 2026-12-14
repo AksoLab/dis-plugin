@@ -23,5 +23,10 @@ cp -R "$src" "$dst"
 # Drop files the app writes into installed copies, and OS junk.
 find "$dst" \( -name '.dis-skill.json' -o -name '.DS_Store' \) -delete
 
-echo "synced $src -> skills/dis-design"
-git -C "$root" status --short -- skills/dis-design || true
+# Skill-only copy submitted to the Claude plugin directory.
+rm -rf "$root/claude-directory/skills/dis-design"
+mkdir -p "$root/claude-directory/skills"
+cp -R "$dst" "$root/claude-directory/skills/dis-design"
+
+echo "synced $src -> skills/dis-design, claude-directory/skills/dis-design"
+git -C "$root" status --short -- skills/dis-design claude-directory/skills || true

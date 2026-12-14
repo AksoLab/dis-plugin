@@ -1,0 +1,17 @@
+{
+  "name": "dis-design",
+  "displayName": "Dis",
+  "version": "0.1.0",
+  "description": "Design skill for Dis, a macOS design canvas your agent edits live: brief → direction → build → critique with lint and screenshots. Requires the free Dis app.",
+  "author": {
+    "name": "AksoLab",
+    "url": "https://disein.app/"
+  },
+  "homepage": "https://disein.app/",
+  "repository": "https://github.com/AksoLab/dis-plugin",
+  "license": "MIT",
+  "keywords": ["design", "ui", "canvas", "mcp", "prototyping", "design-system", "macos"],
+  "icon": "./.claude-plugin/icon.png",
+  "privacyPolicyUrl": "https://disein.app/privacy",
+  "termsOfServiceUrl": "https://disein.app/terms"
+}
