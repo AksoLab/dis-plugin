@@ -15,6 +15,12 @@ screenshot checks, numeric rules for spacing, type, color and contrast, and chec
 
 - "Design a pricing page for a note-taking app in Dis."
 - "Address the open comments on this design."
+- "Make a dark mode for this screen, then screenshot and lint it."
+
+## Troubleshooting
+
+- Skill runs but no Dis tools: Dis isn't open, or Claude isn't connected. Open Dis, then **Settings › Agents**.
+- Tools fail with 401: reopen Dis to refresh its local access token.
 
 ## Data
 
@@ -25,6 +31,11 @@ on your own Mac through Dis's local MCP server. Privacy policy: https://disein.a
 
 The full plugin (skill plus MCP server config) is at the root of this repository:
 https://github.com/AksoLab/dis-plugin
+
+## Support and security
+
+Questions and bugs: https://github.com/AksoLab/dis-plugin/issues or hello@disein.app.
+Security issues: email hello@disein.app with "Security" in the subject. Please don't open a public issue.
 
 ## License
 
