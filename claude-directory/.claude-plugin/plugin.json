@@ -9,6 +9,8 @@
   },
   "homepage": "https://disein.app/",
   "repository": "https://github.com/AksoLab/dis-plugin",
+  "documentationUrl": "https://disein.app/docs",
+  "supportUrl": "https://github.com/AksoLab/dis-plugin/issues",
   "license": "MIT",
   "keywords": ["design", "ui", "canvas", "mcp", "prototyping", "design-system", "macos"],
   "icon": "./.claude-plugin/icon.png",
